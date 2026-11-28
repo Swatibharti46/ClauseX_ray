@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Agrave Pro';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/agrave-pro-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/agrave-pro-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@layer base {
+  :root {
+    --ink: #111111;
+    --bone: #f3f0e6;
+    --paper: #e6e4de;
+    --c1: #f4f03a;
+    --c2: #ffa8e4;
+    --c3: #b9b744;
+    --c4: #ff5a14;
+    --c5: #e3a83c;
+    --c6: #ff6b57;
+    --lav: #a9a2e0;
+    --mint: #b9f0c6;
+    --blue: #6e8bff;
+    --lime: #d7f246;
+    --cyan: #6be8f2;
+    --peach: #ffb58a;
+    --ghost: #1c1c1b;
+    --rule-dark: #3a3a38;
+    --rule-light: #c9c5ba;
+    --muted-bone: #b8b4a9;
+    --font-display: 'Agrave Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'Agrave Pro', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'Agrave Pro', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  html {
+    font-size: 17px;
+  }
+
+  html,
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.65;
+    letter-spacing: 0.012em;
+    font-synthesis: weight style;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display, .font-body, .font-mono {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .tabular-nums {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .blocks-btn {
+    transition: transform 0.12s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.16s ease, color 0.16s ease;
+  }
+
+  .blocks-btn:active {
+    transform: scale(0.95);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

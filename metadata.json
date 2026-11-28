@@ -1,0 +1,8 @@
+{
+  "name": "clauseX-ray",
+  "description": "clauseX-ray — Country-aware, multi-bank financial document intelligence for retail borrowers, startups, corporate treasuries, CAs, and loan DSAs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
