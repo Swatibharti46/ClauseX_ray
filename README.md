@@ -1,4 +1,4 @@
-# ClauseX-ray
+# ClauseX-ray [Gemini4Sprints submission 27/11/2026]
 
 **Country-aware, multi-bank financial document intelligence** for retail borrowers, startups & MSMEs, corporate treasuries, Chartered Accountants (CAs), and loan DSAs.
 
