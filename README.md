@@ -5,6 +5,11 @@
 Unlike generic NDA/SaaS contract scanners, **clauseX-ray** cross-references regulated banking agreements—personal loans, credit cards, MSME/Udyam sanction letters, Bank Guarantees, and Agreed Bank Insurance clauses—directly against central-bank law to expose linguistic wordplay traps, statutory violations, and exact worst-case currency impact before you sign.
 
 ---
+Deployed Link : **https://github.com/Swatibharti46/ClauseX_ray**
+
+Demo video: **https://www.youtube.com/watch?v=DRjMCO50UtI**
+
+---
 
 ## Architecture: The 3-Layer Knowledge Engine
 
